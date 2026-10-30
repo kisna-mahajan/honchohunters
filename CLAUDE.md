@@ -28,6 +28,7 @@ sitemap.xml, robots.txt       SEO
 llms.txt                      Plain-language site summary for AI crawlers (keep in sync with page content)
 .claude/launch.json           Local preview server config ("site", port 8765)
 .claude/pages_server.py       Tiny Python static server that mimics GitHub Pages URL resolution
+.claude/agents/, rules/       Model routing: Sonnet by default, scout/builder/reviewer subagents
 ```
 
 ## Architecture
