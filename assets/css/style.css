@@ -1330,6 +1330,7 @@ img { max-width: 100%; display: block; }
   .hero-stats { padding: 22px 22px; margin: 0 16px; border-radius: 12px; }
   .hero--home { padding-bottom: 160px; }
   .stats { grid-template-columns: repeat(2, 1fr); gap: 24px 16px; }
+  .stats > :last-child:nth-child(odd) { grid-column: 1 / -1; }
   .stat__number { font-size: clamp(1.1rem, 5.2vw, 1.8rem); white-space: nowrap; }
   .stat__label { font-size: 0.8rem; }
   .marquee {
