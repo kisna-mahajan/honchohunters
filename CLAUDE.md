@@ -1,6 +1,6 @@
 # honchohunters
 
-Marketing website for **Honcho Hunters** (honchohunters.com), a confidential executive search and leadership intelligence platform founded by Anil Mahajane, MBA (IIFT). It also recruits independent recruiters into a Channel Partner Network.
+Marketing website for **Honcho Hunters** (honchohunters.com), a confidential executive search and leadership intelligence platform. It also recruits independent recruiters into a Channel Partner Network.
 
 ## Tech Stack
 - Hand-written static HTML + one shared stylesheet + one small JS file. No build step, no framework, no package.json.
@@ -14,7 +14,7 @@ Marketing website for **Honcho Hunters** (honchohunters.com), a confidential exe
 ## Project Structure
 ```
 index.html                    Home page
-about/index.html              About / founder
+about/index.html              About (founder section, unnamed)
 defence/ gcc/ healthcare/     Practice (industry vertical) pages, each an index.html
 consumer-electronics/ steel/ cement/
 engage/index.html             "Share Your Profile" form for senior candidates
@@ -93,12 +93,15 @@ llms.txt                      Plain-language site summary for AI crawlers (keep 
 
   Light/white backgrounds are re-alternated so every change curves. Not done, because they add words: a skip link, the email address beside mandate buttons, a mandate form, a second mandate button on About.
 
+- 2026-12-05: Owner preference: **the founder's name must not appear anywhere on the site** (visible text, meta, JSON-LD, llms.txt, alt text). The founder is described only by background ("an IIFT-trained management graduate (MBA, 1984)", "our founder"). Removed from About (intro, card, FAQ, FAQPage JSON-LD; the Person JSON-LD block was deleted), the three Channel Partner pages and llms.txt. The Channel Partner Contact blocks now lead with the company line. The name remains in git history and in search-engine caches until they recrawl.
+- Phone number +91 73031 05919 is shown only on the Channel Partner pages (Contact section `tel:` link and WhatsApp button on all three, plus the Option 2 hero WhatsApp button) and in llms.txt. No footer and no other page shows it.
+
 ## Known Issues
 - None open. On 2026-10-20 the owner confirmed both Channel Partner forms (`/channel-partners-01`, `/channel-partners-02`) work on the live site: test emails arrived and the instant thank-you shows. If a form is ever added on a new page, formsubmit.co may ask the inbox owner to confirm its first submission.
 
 ## Pending Work
 1. Owner to decide: trim the long hero paragraphs on the practice pages (Defence runs to about 9 lines on a phone) the way the Channel Partner heroes were trimmed. This is a wording change, so get approval first.
-2. Owner to decide: whether to show the Mobile / WhatsApp number in the footer on every page. It is currently in no footer, only in the Channel Partner Contact sections.
+2. Owner to decide: whether to show the Mobile / WhatsApp number in the footer on every page. It is currently in no footer, only on the Channel Partner pages (see Current State).
 3. Submit the updated sitemap in Google Search Console and Bing Webmaster Tools (Bing: also paste all 12 URLs into URL Submission), then monitor indexing, especially the three Channel Partner URLs. All 12 sitemap `lastmod` dates were set to 2026-10-20 after the redesign; bump a page's date whenever its content changes.
 4. Owner to decide (each adds words, so it was left out of the redesign):
    - a "skip to content" link
