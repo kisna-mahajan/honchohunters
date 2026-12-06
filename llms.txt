@@ -2,7 +2,7 @@
 
 > Confidential executive search and leadership intelligence platform connecting organisations with proven senior leaders across Defence, Global Capability Centres (GCC), Healthcare, Consumer Electronics, Steel, and Cement industries in India.
 
-Honcho Hunters is a C-Suite Talent Management Consulting initiative, founded on the leadership and consulting legacy of a former CEO with over 30 years of senior leadership experience across diverse industries. The platform does not operate as a public CV marketplace. It builds confidential, sector-specialised leadership networks and evaluates candidates on leadership maturity and strategic fit, not keyword-matched resumes.
+Honcho Hunters is founded on the leadership and consulting legacy of a former CEO with over 30 years of senior leadership experience across diverse industries. The platform does not operate as a public CV marketplace. It builds confidential, sector-specialised leadership networks and evaluates candidates on leadership maturity and strategic fit, not keyword-matched resumes.
 
 ## Practice Areas
 
@@ -32,4 +32,4 @@ Neither model guarantees assignments, placements or earnings. Mobile / WhatsApp:
 
 ## About
 
-[honchohunters.com/about/](https://honchohunters.com/about/) - background on the founder and the C-Suite Talent Management Consulting initiative behind Honcho Hunters.
+[honchohunters.com/about/](https://honchohunters.com/about/) - background on the founder and the approach behind Honcho Hunters.
